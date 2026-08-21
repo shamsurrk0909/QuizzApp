@@ -4,7 +4,7 @@ A fully functional quiz application built with React.js that allows users to tes
 
 ---
 
-## 📋 Table of Contents
+## 📋 - Table of Contents
 
 - [Demo](#demo)
 - [Features](#features)
