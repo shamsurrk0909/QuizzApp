@@ -1,4 +1,4 @@
-# Quiz App - SRK
+# Quiz App by SRK
 
 A fully functional quiz application built with React.js that allows users to test their knowledge with multiple-choice questions. The app provides instant feedback on answers, tracks scores, and includes a reset functionality for replayability.
 
