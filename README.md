@@ -188,7 +188,7 @@ quiz-app/
 
 ---
 
-## 📊 Data Structure
+## 📊 Data Structures
 
 ### Question Data Format (`data.js`)
 
