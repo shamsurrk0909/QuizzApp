@@ -47,7 +47,7 @@ A fully functional quiz application built with React.js that allows users to tes
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies Used for the App
 
 - **React.js** - Frontend framework
 - **JavaScript (ES6)** - Programming language
